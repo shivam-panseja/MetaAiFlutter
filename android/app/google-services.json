@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "249062849165",
+    "project_id": "metaai-70781",
+    "storage_bucket": "metaai-70781.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:249062849165:android:640c4b8960e5aba96d40c4",
+        "android_client_info": {
+          "package_name": "com.mymetaai.mymeta_ai_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0l3rgop9-KbxJJnLvwCc0PNXKKxUrVBw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
